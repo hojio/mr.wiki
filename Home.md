@@ -2,6 +2,6 @@
 * 写真論
     * [「明るい部屋―写真についての覚書」ロラン バルト](lachambreclaire_rolandbarthes)
     * [「写真論」スーザン ソンタグ](onphotography_susansontag)
-    * [「他者の苦痛へのまなざし」スーザン ソンタグ]()
-    * [「写真講義」ルイジ ギッリ]()
+    * [「他者の苦痛へのまなざし」スーザン ソンタグ](regardingthepainofothers_susansontag)
+    * [「写真講義」ルイジ ギッリ](lezionidifotografia_luigighirri)
     * [「映像の歴史哲学」多木 浩二]()
